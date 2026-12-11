@@ -20,8 +20,8 @@ HTML, CSS, JavaScript
 ## Como rodar
 
 ```sh
-git clone https://github.com/daduara-estudos/rocketseat-antes-e-depois-ia.git
-cd rocketseat-antes-e-depois-ia
+git clone https://github.com/daduara-estudos/comparador-antes-depois.git
+cd comparador-antes-depois
 ```
 
 Abra o `index.html` no navegador. Não há build nem dependências.
